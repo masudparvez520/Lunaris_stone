@@ -1,0 +1,15 @@
+Lunaris OS 3.13 - Android 16 (Vanilla | Community)
+Device: stone (Redmi Note 12 5G / POCO X5 5G)
+Build Date: 2026-12-04
+Kernel Version: 5.4.304-Vertex-Awakened
+Maintainer: Masud Parvez
+
+ROM Filename: Lunaris-AOSP-stone-Community-3.13-VANILLA-2026120322.zip
+MD5: 435f438c1b427d110b70c1692eb24c53
+
+Changelog:
+- Initial Lunaris OS 3.13 (Android 16) Vanilla Community build
+- Built with 5.4.304-Vertex-Awakened kernel
+- Added support for Face Unlock, High Brightness Mode (HBM), and Bypass Charging
+- Enabled system blur effects and call recording
+- General performance and stability improvements
