@@ -8,5 +8,5 @@ ROM Filename: Lunaris-AOSP-stone-Community-3.13-VANILLA-2026120406.zip
 MD5: 8fd8b3e5baee1cff49339a29f28d7438
 
 What's new:
-- About phone now shows maintainer name (Masud Parvez) and real hardware info (Redmi Note 12 5G, Snapdragon 4 Gen 1, 5000 mAh, 6.67" AMOLED 120Hz)
+- About phone now shows maintainer name (Masud Parvez) and real hardware info — Redmi Note 12 5G: Snapdragon 4 Gen 1, 5000 mAh, 6.67" AMOLED 120Hz; POCO X5 5G: Snapdragon 695, 5000 mAh, 6.67" AMOLED 120Hz
 - Latest kernel 5.4.305-Vertex-Awakened
